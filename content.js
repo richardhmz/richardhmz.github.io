@@ -8,7 +8,7 @@ window.SITE = {
 
   // In any text: [words](https://address) makes a link, **words** makes bold.
   bio: [
-    "I am a Ph.D. candidate in the [Department of Electrical and Computer Engineering](https://ece.duke.edu/) at **Duke University**, working in the FuNCtions Lab with Prof. [Tingjun Chen](https://functions-lab.github.io/). My research is on the control and automation of optical systems, with a current focus on agentic AI for optical networks and on quantum networking.",
+    "I am a Ph.D. candidate in the [Department of Electrical and Computer Engineering](https://ece.duke.edu/) at **Duke University**, working in the Functions Lab with Prof. [Tingjun Chen](https://functions-lab.github.io/). My research is on the control and automation of optical systems, with a current focus on agentic AI for optical networks and on quantum networking.",
     "Before Duke, I received an M.S. in Electrical Engineering from the **California Institute of Technology (Caltech)**, and a B.S. in Optical Engineering and a B.A. in Computer Science from the **University of Rochester**.",
     // Pre-Duke research sentence, commented out (was the end of the paragraph above):
     // "Along the way I worked on integrated photonics and metasurfaces at MIT and Rochester, and on automated meta-optics characterization at [Metalenz](https://www.metalenz.com/)."
@@ -71,7 +71,7 @@ window.SITE = {
   research: [
     {
       title: "Agentic AI for Optical Systems Control",
-      period: "Duke, FuNCtions Lab, with NEC Laboratories America",
+      period: "Duke, Functions Lab, with NEC Laboratories America",
       summary: "LLM agents that configure, measure and control real optical hardware through Model Context Protocol (MCP) tools. The work spans a unified single-agent framework for heterogeneous testbeds, hierarchical multi-agent control with locally hosted LLMs, and agentic tools for automated photonic device characterization.",
       tags: ["LLM agents", "MCP", "Multi-agent systems", "Local LLMs"],
       image: "",
@@ -79,7 +79,7 @@ window.SITE = {
     },
     {
       title: "Optical Network Digital Twins",
-      period: "Duke, FuNCtions Lab, with Trinity College Dublin",
+      period: "Duke, Functions Lab, with Trinity College Dublin",
       summary: "Models that predict how optical power evolves along multi-span amplified links, a building block of network digital twins. This includes DiscOptics, in which LLM agents design, train and refine power spectrum predictors on their own.",
       tags: ["Digital twins", "LLM agents", "Machine learning", "EDFA modeling"],
       image: "",
@@ -87,7 +87,7 @@ window.SITE = {
     },
     {
       title: "Quantum Networking Coexisting with Classical Traffic",
-      period: "Duke, FuNCtions Lab, with Duke Quantum Center",
+      period: "Duke, Functions Lab, with Duke Quantum Center",
       summary: "Ion–photon entanglement distributed over deployed fiber that carries Ethernet and 5G traffic at the same time, showing that quantum networks can run on active classical infrastructure.",
       tags: ["Quantum networks", "Trapped ions", "Quantum–classical coexistence"],
       image: "",
@@ -216,7 +216,7 @@ window.SITE = {
         heading: "Experience",
         // title = position only; place = organisation · group — location; detail = what you did
         items: [
-          { title: "Research Assistant", place: "Duke University · [FuNCtions Lab](https://functions-lab.github.io/) — Durham, NC", period: "Aug. 2025 – Present", detail: "Agentic AI and MCP-based control of optical systems; quantum network experiments." },
+          { title: "Research Assistant", place: "Duke University · [Functions Lab](https://functions-lab.github.io/) — Durham, NC", period: "Aug. 2025 – Present", detail: "Agentic AI and MCP-based control of optical systems; quantum network experiments." },
           { title: "Research Intern", place: "[NEC Laboratories America](https://www.nec-labs.com/) · ONS Department — Princeton, NJ", period: "May 2026 – Aug. 2026", detail: "Multi-agent control of optical network hardware using self-hosted, open-source LLMs." },
           { title: "Research Affiliate", place: "MIT · Electronic Materials Group — Cambridge, MA", period: "Jun. 2024 – Aug. 2024", detail: "Dark current and quantum efficiency modeling of Ge–Si photodiodes." },
           { title: "Research Assistant", place: "University of Rochester · Cotrufo Lab — Rochester, NY", period: "Jan. 2024 – Jun. 2024", detail: "Phase-change metasurfaces for switchable image processing." },
