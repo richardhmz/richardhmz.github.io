@@ -98,6 +98,8 @@ a:hover { text-decoration-color: var(--accent); }
   font: 600 3rem var(--display);
 }
 .portrait img { width: 100%; height: 100%; object-fit: cover; }
+/* Zoom in on the face: keeps the top edge (space above the head) and trims the bottom 20% of the photo. The photo file itself is unchanged. */
+.portrait img { transform: scale(1.25); transform-origin: 50% 0; }
 .profile h1 { font-size: 1.55rem; margin-top: 1.4rem; }
 .role {
   display: inline-block; margin: .8rem 0 0; padding: .3rem .9rem; border-radius: 999px;
