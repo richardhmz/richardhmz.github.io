@@ -71,6 +71,7 @@ window.SITE = {
   research: [
     {
       title: "Agentic AI for Optical Systems Control",
+      figure: "agentic",
       period: "Duke, Functions Lab, with NEC Laboratories America",
       summary: "LLM agents that configure, measure and control real optical hardware through Model Context Protocol (MCP) tools. The work spans a unified single-agent framework for heterogeneous testbeds, hierarchical multi-agent control with locally hosted LLMs, and agentic tools for automated photonic device characterization.",
       tags: ["LLM agents", "MCP", "Multi-agent systems", "Local LLMs"],
@@ -79,6 +80,7 @@ window.SITE = {
     },
     {
       title: "Optical Network Digital Twins",
+      figure: "twin",
       period: "Duke, Functions Lab, with Trinity College Dublin",
       summary: "Models that predict how optical power evolves along multi-span amplified links, a building block of network digital twins. This includes DiscOptics, in which LLM agents design, train and refine power spectrum predictors on their own.",
       tags: ["Digital twins", "LLM agents", "Machine learning", "EDFA modeling"],
@@ -87,6 +89,7 @@ window.SITE = {
     },
     {
       title: "Quantum Networking Coexisting with Classical Traffic",
+      figure: "quantum",
       period: "Duke, Functions Lab, with Duke Quantum Center",
       summary: "Ion–photon entanglement distributed over deployed fiber that carries Ethernet and 5G traffic at the same time, showing that quantum networks can run on active classical infrastructure.",
       tags: ["Quantum networks", "Trapped ions", "Quantum–classical coexistence"],

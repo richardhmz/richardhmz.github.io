@@ -145,11 +145,38 @@
         r.links && r.links.length ? el("div", { class: "card-links" }, r.links.map(function (l) { return link(l); })) : null,
         el("ul", { class: "chips" }, (r.tags || []).map(function (t) { return el("li", {}, t); })),
       ]);
+      var fig = null;
+      if (r.figure && window.DIAGRAMS && window.DIAGRAMS[r.figure]) {
+        fig = el("div", { class: "diagram" });
+        fig.innerHTML = window.DIAGRAMS[r.figure]();
+      }
       $("research-list").appendChild(el("article", { class: "card" }, [
-        r.image ? el("img", { src: r.image, alt: "", loading: "lazy" }) : null,
+        fig || (r.image ? el("img", { src: r.image, alt: "", loading: "lazy" }) : null),
         body,
       ]));
     });
+    // Play each diagram once when it scrolls into view, and again when the card is hovered.
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!still && "IntersectionObserver" in window) {
+      var play = function (fig) {
+        fig.classList.remove("play");
+        void fig.offsetWidth; // restart the animations
+        fig.classList.add("play");
+        fig.dataset.played = Date.now();
+      };
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { play(e.target); seen.unobserve(e.target); }
+        });
+      }, { threshold: 0.4 });
+      [].forEach.call(document.querySelectorAll("#research-list .diagram"), function (fig) {
+        fig.classList.add("armed");
+        seen.observe(fig);
+        fig.parentNode.addEventListener("mouseenter", function () {
+          if (Date.now() - (+fig.dataset.played || 0) > 5000) play(fig);
+        });
+      });
+    }
   }
 
   // ---- Publications (grouped by year, newest first) ----
