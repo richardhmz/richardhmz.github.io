@@ -152,7 +152,7 @@ a:hover { text-decoration-color: var(--accent); }
 
 /* News */
 /* News is one timeline: date on the left, a rail with a dot, the item on the right. */
-.news { --date: 5.2rem; --rail: 1.3rem; list-style: none; margin: 0; padding: .2rem 0 0; overflow-y: auto; position: relative; scrollbar-width: thin; }
+.news { --date: 5.2rem; --rail: 1.3rem; list-style: none; margin: 1.5rem 0 0; padding: .2rem 0 0; font-size: .92rem; overflow-y: auto; position: relative; scrollbar-width: thin; }
 .news li { position: relative; display: grid; grid-template-columns: var(--date) 1fr; column-gap: calc(var(--rail) * 2); padding-bottom: 1.4rem; }
 .news li:last-child { padding-bottom: .2rem; }
 .news li::before { /* the rail */
@@ -166,7 +166,7 @@ a:hover { text-decoration-color: var(--accent); }
   width: 9px; height: 9px; border-radius: 50%;
   background: var(--accent); box-shadow: 0 0 0 4px var(--surface);
 }
-.news.more { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 44px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 44px), transparent); }
+.news.fade { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 44px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 44px), transparent); }
 .news .period { color: var(--accent); text-align: right; padding-top: .15rem; white-space: nowrap; }
 
 /* Research summary on the home page */
@@ -301,12 +301,12 @@ button.button { font-family: var(--sans); cursor: pointer; }
 .card:hover, .themes li:hover, .pub:hover { transform: translateY(-2px); border-color: var(--accent); background: var(--surface); }
 .themes .t-num { font: 600 1.5rem/1 var(--display); letter-spacing: -.02em; color: var(--accent); }
 
-/* Timelines: ring markers; the newest one is filled */
+/* Timelines: ring markers; only current entries (period ending in "Present") are filled */
 .timeline li::before, .news li::after {
   background: var(--surface); border: 2px solid var(--accent); box-shadow: 0 0 0 4px var(--surface);
   width: 9px; height: 9px; box-sizing: border-box; transition: background .2s;
 }
-.timeline li:first-child::before, .news li:first-child::after, .timeline li:hover::before, .news li:hover::after { background: var(--accent); }
+.timeline li.current::before, .timeline li:hover::before, .news li:hover::after { background: var(--accent); }
 
 /* Buttons: flat ink, squared */
 .button {

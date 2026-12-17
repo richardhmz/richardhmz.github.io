@@ -119,7 +119,7 @@
     // Show four news items; with more, the list scrolls and the fifth peeks in as a hint.
     function fitNews() {
       var list = $("news-list"), items = list.children;
-      if (items.length <= 4) { list.style.maxHeight = ""; list.classList.remove("more"); return; }
+      if (items.length <= 4) { list.style.maxHeight = ""; list.classList.remove("fade"); return; }
       var four = items[3].offsetTop + items[3].offsetHeight - items[0].offsetTop;
       list.style.maxHeight = (four + 30) + "px";
       fadeNews();
@@ -127,7 +127,7 @@
     // Fade the bottom edge while there is more news below; clear it at the end of the list.
     function fadeNews() {
       var list = $("news-list");
-      list.classList.toggle("more", list.scrollTop + list.clientHeight < list.scrollHeight - 4);
+      list.classList.toggle("fade", list.scrollTop + list.clientHeight < list.scrollHeight - 4);
     }
     $("news-list").addEventListener("scroll", fadeNews);
     fitNews();
@@ -186,7 +186,8 @@
   // ---- Timelines (CV page, and Education / Experience on the home page) ----
   function timeline(items) {
     return el("ul", { class: "timeline" }, items.map(function (e) {
-      return el("li", {}, [
+      // Ongoing entries (period ends in "Present") get a filled marker.
+      return el("li", { class: /present\s*$/i.test(e.period || "") ? "current" : "" }, [
         el("div", { class: "t-head" }, [
           el("div", { class: "t-title" }, e.title),
           e.period ? el("div", { class: "period" }, e.period) : null,
